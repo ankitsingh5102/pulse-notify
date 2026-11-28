@@ -1,0 +1,25 @@
+:root { --bg:#f6f7f9; --card:#fff; --text:#1b1f24; --muted:#66707a; --accent:#5f3dc4; --border:#e3e6ea; --err:#c92a2a; --unread:#f3f0ff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111418; --card:#1a1e24; --text:#e7eaee; --muted:#9aa4ae; --accent:#9775fa; --border:#2a3038; --err:#ff8787; --unread:#251f3a; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,-apple-system,sans-serif; }
+main { max-width:860px; margin:0 auto; padding:28px 16px 80px; }
+main.narrow { max-width:420px; }
+h1 { margin:0; } h2 { margin:0 0 10px; font-size:17px; }
+.muted { color:var(--muted); } .small { font-size:13px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px; margin-top:18px; }
+.stack { display:flex; flex-direction:column; gap:10px; }
+.row { display:flex; gap:8px; align-items:center; } .wrap { flex-wrap:wrap; } .between { justify-content:space-between; }
+.top { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+input { padding:9px 10px; border:1px solid var(--border); border-radius:6px; background:var(--bg); color:var(--text); font:inherit; }
+button { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:7px 12px; cursor:pointer; font:inherit; font-size:14px; }
+button.ghost { background:transparent; color:var(--text); border:1px solid var(--border); }
+button:disabled { opacity:.5; cursor:not-allowed; }
+.bell { position:relative; background:transparent; border:1px solid var(--border); font-size:18px; padding:4px 12px; }
+.badge { position:absolute; top:-6px; right:-6px; background:#e03131; color:#fff; border-radius:999px; font-size:11px; padding:1px 6px; }
+.list { list-style:none; margin:0; padding:0; }
+.list li { display:flex; justify-content:space-between; gap:10px; align-items:center; padding:10px 6px; border-top:1px solid var(--border); flex-wrap:wrap; }
+.list li.unread { background:var(--unread); cursor:pointer; border-radius:6px; }
+.dot { display:inline-block; width:8px; height:8px; border-radius:50%; background:#adb5bd; } .dot.on { background:#2f9e44; }
+.error { margin-top:12px; color:var(--err); border:1px solid var(--err); border-radius:8px; padding:8px 12px; }
+.toast { position:fixed; bottom:20px; left:50%; transform:translateX(-50%); background:var(--text); color:var(--bg); padding:10px 16px; border-radius:8px; max-width:calc(100% - 32px); box-shadow:0 6px 20px rgba(0,0,0,.2); }
+code { background:var(--border); padding:1px 4px; border-radius:4px; }
